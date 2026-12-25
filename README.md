@@ -7,6 +7,8 @@ Following the announcement of an AI-assisted proof of density of hyperbolicity a
 
 * [Absence of line fields and density of hyperbolicity](finite-type-linefields-v10.pdf)
 
+A Lean verification of the results is in progress.
+
 ## Manuscripts on Siegel discs
 
 Following Geyer's AI-assisted proof of the necessity of Bryuno's condition for rational functions (later extended by him to finite-type meromorphic functions), I asked AI to investigate some of these questions further.
