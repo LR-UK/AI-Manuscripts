@@ -13,7 +13,7 @@ A Lean verification of the results is in progress.
 
 Following Geyer's AI-assisted proof of the necessity of Bryuno's condition for rational functions (later extended by him to finite-type meromorphic functions), I asked AI to investigate some of these questions further.
 
-* [Necessity of Bryuno's condition for general finite-type maps on Riemann surfaces](finite-type-bryuno-v2.pdf) [Updated version 2 now includes the fact that non-Herman Siegel discs are compactly contained in the domain of definition and do not contain a critical point on the boundary]
+* [Necessity of Bryuno's condition for general finite-type maps on Riemann surfaces](finite-type-bryuno_v2.pdf) [Updated version 2 now includes the fact that non-Herman Siegel discs are compactly contained in the domain of definition and do not contain a critical point on the boundary]
 * [An entire function with a (non-Bryuno) Siegel disc bounded by a pseudo-circle](entire-pseudocircle.pdf)
 * [Compactly contained Bryuno Siegel discs are Jordan domains](bryuno-jordan.pdf) This also includes the fact that the boundary contains a critical point if and only the Herman condition holds. The main theorem actually holds for a larger class of rotation number: even non-Bryuno Siegel discs with rotation numbers in this class are necessarily Jordan domains.
 * [Accessibility of the singular value from the escaping set, for bounded-type Siegel discs of exponential maps](Siegel-escaping-accessibility-v1.pdf) This builds on the preprint by Yuming Fu, Fei Yang and Gaofei Zhang.
